@@ -1,0 +1,24 @@
+
+npx create-react-app monsters-rolodex
+
+-----cowsay app npm vs npx-----
+npm i -g cowsay
+i = install
+g = global
+
+cowsay hello
+
+npm list -> only for local
+npm list -g cowsay
+
+npm uninstall -g cowsay
+
+npx cowsay hello
+
+npm list and -g => empty
+npx installs the package, runs it and the immediatelly deletes it
+
+
+
+--------------------------------------------
+yarn start
