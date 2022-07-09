@@ -22,3 +22,16 @@ npx installs the package, runs it and the immediatelly deletes it
 
 --------------------------------------------
 yarn start
+yarn build
+
+
+-------------------
+Object.assign({}, obj_1) -> creates a different object
+this.setState -> what object you give will give will be set in the state object
+                (sets to a different object -> shadow merge, so react detects
+                 this change and rerenders the component)
+              -> is a a async call, this is why sync calls may not be updated while both
+                 are running
+
+// run js file
+node .\promises.js
