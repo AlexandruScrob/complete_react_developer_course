@@ -1,7 +1,7 @@
 import { Component } from "react";
 
 import CardList from "./components/card-list/card-list.component";
-import SearchBox from "./components/search-box/search-box-component";
+import SearchBox from "./components/search-box/search-box.component";
 import "./App.css";
 
 class App extends Component {
@@ -50,6 +50,7 @@ class App extends Component {
     // rerenders when setstate is called or when react component props change
     return (
       <div className="App">
+        <h1 className="app-title">Monsters Rolodex</h1>
         <SearchBox
           onChangeHandler={onSearchChange}
           placeholder="search monsters"
