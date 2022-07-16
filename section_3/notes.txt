@@ -35,3 +35,11 @@ this.setState -> what object you give will give will be set in the state object
 
 // run js file
 node .\promises.js
+
+--------------------------------------------
+
+yarn upgrade react react-dom --latest
+
+--------------------------------------------
+
+https://www.unpkg.com/react@18.0.0-rc.0/umd/react.development.js
