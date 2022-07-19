@@ -4,3 +4,9 @@ Add SaSS: yarn add sass
 - has .scss
 - we can nest classes and add custom styles
 ----------------------------------------------------------------------------------------
+Docs:
+ - https://reactrouter.com
+
+ ----------------------------------------------------------------------------------------
+
+ yarn add react-router-dom@6
