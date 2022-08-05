@@ -8,8 +8,17 @@ Docs:
  - https://reactrouter.com
  - https://styled-components.com/
 
- ----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
 
  yarn add react-router-dom@6
  yarn add firebase
  yarn add styled-components
+
+----------------------------------------------------------------------------------------
+
+Netlify
+
+basic build settings:
+- Base directory
+- CI=yarn build
+- build
