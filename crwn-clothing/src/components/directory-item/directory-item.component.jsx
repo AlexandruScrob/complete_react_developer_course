@@ -1,3 +1,5 @@
+import { useNavigate } from "react-router-dom";
+
 import {
   BackgroundImage,
   Body,
@@ -5,11 +7,14 @@ import {
 } from "./directory-item.styles";
 
 const DirectoryItem = ({ category }) => {
-  const { imageUrl, title } = category;
+  const { imageUrl, title, route } = category;
+  const navigate = useNavigate();
+
+  const onNavigateHandler = () => navigate(route);
 
   // NOTE we can use style variables in scss (custom styles)
   return (
-    <DirectoryItemcontainer>
+    <DirectoryItemcontainer onClick={onNavigateHandler}>
       <BackgroundImage
         imageUrl={imageUrl}
         // style={{
