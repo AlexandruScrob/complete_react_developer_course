@@ -2,10 +2,14 @@ import { compose, applyMiddleware, createStore } from "redux";
 import { persistStore, persistReducer } from "redux-persist";
 import storage from "redux-persist/lib/storage";
 import logger from "redux-logger";
-import thunk from "redux-thunk";
+
+// NOTE: sagas replace thunks
+// import thunk from "redux-thunk";
+import createSagaMiddleware from "redux-saga";
 
 // import { configureStore } from "@reduxjs/toolkit";
 import { rootReducer } from "./root-reducer";
+import { rootSaga } from "./root-saga";
 
 const persistConfig = {
   key: "root",
@@ -14,12 +18,15 @@ const persistConfig = {
   whitelist: ["cart"],
 };
 
+const sagaMiddleware = createSagaMiddleware();
+
 const persistedReducer = persistReducer(persistConfig, rootReducer);
 
 // filter out falsy statements
 const middleWares = [
   process.env.NODE_ENV !== "production" && logger,
-  thunk,
+  //thunk,
+  sagaMiddleware,
 ].filter(Boolean);
 
 const composeEnhancer =
@@ -35,5 +42,7 @@ export const store = createStore(
   undefined,
   composedEnhancers
 );
+
+sagaMiddleware.run(rootSaga);
 
 export const persistor = persistStore(store);

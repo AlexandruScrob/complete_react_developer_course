@@ -10,13 +10,9 @@ Docs:
 
 ----------------------------------------------------------------------------------------
 
- yarn add react-router-dom@6
- yarn add firebase
- yarn add styled-components
+ yarn add react-router-dom@6 firebase styled-components
  yarn add redux react-redux redux-logger @reduxjs/toolkit
- yarn add reselect
- yarn add redux-persist
- yarn add redux-thunk
+ yarn add reselect redux-persist redux-thunk redux-saga
 
 + add react and redux devtools to browser extensions
 
