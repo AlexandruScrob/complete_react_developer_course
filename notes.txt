@@ -13,6 +13,8 @@ Docs:
  yarn add react-router-dom@6 firebase styled-components
  yarn add redux react-redux redux-logger @reduxjs/toolkit
  yarn add reselect redux-persist redux-thunk redux-saga
+ yarn add @stripe/stripe-js @stripe/react-stripe-js
+ yarn add stripe dotenv
 
 + add react and redux devtools to browser extensions
 
@@ -24,3 +26,9 @@ basic build settings:
 - Base directory
 - CI=yarn build
 - build
+
+
+ npm install -g netlify-cli
+
+ netlify login
+ netlify dev
