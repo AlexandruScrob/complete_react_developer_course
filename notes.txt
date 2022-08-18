@@ -32,3 +32,10 @@ basic build settings:
 
  netlify login
  netlify dev
+
+----------------------------------------------------------------------------------------
+TypeScript
+
+npx/yarn create-react-app my-app --template TypeScript
+
+yarn add typescript @types/node @types/react @types/react-dom @types/jest
