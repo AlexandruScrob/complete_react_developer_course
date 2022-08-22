@@ -1,3 +1,5 @@
+import { User } from "firebase/auth";
+
 import { USER_ACTION_TYPES } from "./user.types";
 import {
   createAction,
@@ -45,7 +47,7 @@ export type SignInFailed = ActionWithPayload<
 
 export type SignUpSucces = ActionWithPayload<
   USER_ACTION_TYPES.SIGN_IN_SUCCESS,
-  { user: UserData; additionalDetails: AdditionalInformation }
+  { user: User; additionalDetails: AdditionalInformation }
 >;
 
 export type SignUpfailed = ActionWithPayload<
@@ -81,7 +83,7 @@ export const emailSignInStart = withMatcher(
 );
 
 export const signInSuccess = withMatcher(
-  (user: UserData): SignInSuccess =>
+  (user: UserData & { id: string }): SignInSuccess =>
     createAction(USER_ACTION_TYPES.SIGN_IN_SUCCESS, user)
 );
 
@@ -100,7 +102,8 @@ export const signUpStart = withMatcher(
 );
 
 export const signUpSuccess = withMatcher(
-  (user: UserData, additionalDetails: AdditionalInformation): SignUpSucces =>
+  // when we create a user we're also authenticating => User type
+  (user: User, additionalDetails: AdditionalInformation): SignUpSucces =>
     createAction(USER_ACTION_TYPES.SIGN_IN_SUCCESS, { user, additionalDetails })
 );
 

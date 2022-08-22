@@ -40,3 +40,6 @@ npx/yarn create-react-app my-app --template TypeScript
 
 yarn add typescript @types/node @types/react @types/react-dom @types/jest
 yarn add @types/redux-logger
+yarn add typed-redux-saga
+yarn add --dev babel-plugin-macros
+yarn add @types/styled-components
