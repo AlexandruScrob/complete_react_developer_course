@@ -7,6 +7,8 @@ Add SaSS: yarn add sass
 Docs:
  - https://reactrouter.com
  - https://styled-components.com/
+ - https://developer.mozilla.org/en-US/docs/Web/CSS/@media
+ - https://css-tricks.com/snippets/css/complete-guide-grid/
 
 ----------------------------------------------------------------------------------------
 
@@ -43,3 +45,19 @@ yarn add @types/redux-logger
 yarn add typed-redux-saga
 yarn add --dev babel-plugin-macros
 yarn add @types/styled-components
+
+----------------------------------------------------------------------------------------
+
+Progressive Web App:
+Doc:
+ - https://create-react-app.dev/docs/making-a-progressive-web-app/
+ - https://appsco.pe/
+ - https://web.dev/pwa-checklist/
+ - https://letsencrypt.org/docs/
+ - https://www.npmjs.com/package/express-sslify
+ 
+
+Articles:
+ - http://debuggerdotbreak.judahgabriel.com/2018/04/13/i-built-a-pwa-and-published-it-in-3-app-stores-heres-what-i-learned/
+ - https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
+ - https://jakearchibald.github.io/isserviceworkerready/index.html
