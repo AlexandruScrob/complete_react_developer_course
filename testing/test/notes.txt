@@ -1,0 +1,10 @@
+npm init -y
+
+Installs:
+npm install --save-dev jest
+npm install node-fetch@2
+
+npm test
+
+Docs:
+ - https://pipedream.com/apps/swapi

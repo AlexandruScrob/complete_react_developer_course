@@ -61,3 +61,10 @@ Articles:
  - http://debuggerdotbreak.judahgabriel.com/2018/04/13/i-built-a-pwa-and-published-it-in-3-app-stores-heres-what-i-learned/
  - https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7
  - https://jakearchibald.github.io/isserviceworkerready/index.html
+
+----------------------------------------------------------------------------------------
+
+Testing:
+Doc:
+ - https://jestjs.io/
+ - https://devhints.io/jest
