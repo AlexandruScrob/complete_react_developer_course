@@ -1,0 +1,6 @@
+
+
+
+Empty snapShot solution:
+https://backbencher.dev/articles/empty-shallowwrapper-snapshot-jest-enzyme 
+yarn add --dev enzyme-to-json

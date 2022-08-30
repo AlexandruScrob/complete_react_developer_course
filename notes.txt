@@ -68,3 +68,8 @@ Testing:
 Doc:
  - https://jestjs.io/
  - https://devhints.io/jest
+ - https://enzymejs.github.io/enzyme/
+
+npm test
+npm test -- --coverage 
+npm run test
