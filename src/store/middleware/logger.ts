@@ -4,7 +4,7 @@ import { RootState } from "../store";
 
 // first argument {} means were not extending it at all
 export const loggerMiddleware: Middleware<{}, RootState> =
-  (store) => (next) => (action) => {
+  (store) => (next) => (action: any) => {
     if (!action.type) {
       return next(action);
     }

@@ -73,3 +73,23 @@ Doc:
 npm test
 npm test -- --coverage 
 npm run test
+
+----------------------------------------------------------------------------------------
+
+WebPack and Babel:
+Docs:
+- https://webpack.js.org/concepts/
+- https://www.regexbuddy.com/regex.html
+- https://babeljs.io/docs/en/usage
+- https://webpack.js.org/plugins/html-webpack-plugin/#installation
+
+Repos:
+- https://github.com/babel/babel-loader
+- https://github.com/webpack-contrib/style-loader#style-loader
+- https://github.com/webpack-contrib/css-loader#css-loader
+
+
+Last Error Fixes:
+- update nodejs
+- delete the /node_modules
+- yarn install
